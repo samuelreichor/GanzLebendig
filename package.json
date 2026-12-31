@@ -17,7 +17,7 @@
     "vite-plugin-restart": "^2.0.0"
   },
   "devDependencies": {
-    "vite": "^7",
+    "vite": "^7.3.8",
     "vite-plugin-mkcert": "^1.17.8"
   },
   "optionalDependencies": {
